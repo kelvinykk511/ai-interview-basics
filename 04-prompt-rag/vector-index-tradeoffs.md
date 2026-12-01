@@ -10,7 +10,7 @@
 - **PQ（product quantization）**：768 維切 m 段，每段用 256 個碼字 → 每段 1 byte。768×4B=3072B → m=96 得 96B，壓 32 倍。距離有誤差 → 先粗排，再用原向量 rerank（refine）top-N。專篇見 [product-quantization-ivf-pq.md](./product-quantization-ivf-pq.md)。
 - **SQ int8**：壓 4 倍，誤差細；**binary／RaBitQ**：壓約 32 倍，一定要配 over-fetch + 精排。詳見 [binary-quantization-rabitq.md](./binary-quantization-rabitq.md)。
 - **維度**：Matryoshka 類 embedding 可截短（如 3072→1024），用少少質量換一半以上內存。詳見 [matryoshka-variable-dimensions.md](./matryoshka-variable-dimensions.md)。
-- **內存估算**：1 億 × 768 × 4B ≈ 307GB float32，單機放唔落 → 要 PQ / 分片 / DiskANN 類磁碟索引。
+- **內存估算**：1 億 × 768 × 4B ≈ 307GB float32，單機放唔落 → 要 PQ / 分片 / [DiskANN](./diskann-disk-ann.md) 類磁碟索引。
 
 ### 過濾檢索（多租戶、權限）
 - **pre-filter**：先按條件篩，再喺子集搜。篩剩好少時直接暴力就最準。

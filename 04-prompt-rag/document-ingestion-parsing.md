@@ -17,7 +17,7 @@ Ingestion 就係「將各種文件變成乾淨、有結構、帶 metadata 嘅文
   - 標題層級：用字體大小/粗體推斷，做成章節路徑（`第3章 > 3.2 費率`），寫入 chunk metadata 同 chunk 開頭，提升檢索。
 - **表格**：最常見失分位。抽成 Markdown/HTML 保留行列；大表按行分塊，**每塊重複表頭**，否則「0.1%」唔知係咩欄；合併儲存格要展開；數字題考慮直接存入 SQL 表俾 text-to-SQL/工具查，唔一定 embedding。
 - **OCR**：掃描件、圖片；要記錄置信度，低置信度頁標記人工複核；中英混排、繁簡要揀合適模型；OCR 好貴好慢 → 獨立隊列同配額。
-- **多模態**：圖表/流程圖可以用 VLM 生成文字描述再 embedding，原圖連結放 metadata，回答時可引用頁碼。
+- **多模態**：圖表/流程圖可以用 VLM 生成文字描述再 embedding，原圖連結放 metadata，回答時可引用頁碼。掃描件、複雜表、印章、截圖若「先抽文字再 embed」失真，可用頁級視覺多向量檢索，見 [colpali-visual-document-retrieval.md](./colpali-visual-document-retrieval.md)。
 - **管道工程**：
   - 每階段產物（raw → parsed JSON → chunks）落 S3，方便換 embedding 模型時唔使重新解析。
   - 冪等鍵：`doc_hash + parser_version + chunker_version`；內容冇變就跳過。
