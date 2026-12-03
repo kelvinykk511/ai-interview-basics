@@ -29,5 +29,6 @@
 - [PQ／IVF-PQ 與 int8（分段碼本壓縮，對照 RaBitQ／MRL）](./product-quantization-ivf-pq.md)
 - [文檔解析 Ingestion：PDF、表格、OCR](./document-ingestion-parsing.md)
 - [視覺文檔／ColPali multi-vector（頁當圖、patch MaxSim，對照 OCR 管道）](./colpali-visual-document-retrieval.md)
+- [Layout-aware 解析 vs ColPali（檢索≠抽取、命中後懶抽取、費率走表）](./layout-aware-vs-colpali.md)
 - [Long Context vs RAG（成本、延遲、lost in the middle、混合模式）](./long-context-vs-rag.md)
 - [Context packing／Lost-in-the-middle（組裝順序、預算、U 形 vs prompt cache）](./context-packing-lost-in-the-middle.md)

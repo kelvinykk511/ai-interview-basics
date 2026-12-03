@@ -1,7 +1,7 @@
 # 視覺文檔／ColPali：頁當圖做 late interaction，唔係先 OCR 再當文本
 
 > 2026-12-01 · AI warm-up · 工程面試向  
-> 文本解析管道見 [document-ingestion-parsing.md](./document-ingestion-parsing.md)；ColBERT／MaxSim 見 [colbert-late-interaction.md](./colbert-late-interaction.md)；磁碟索引見 [diskann-disk-ann.md](./diskann-disk-ann.md)；組裝見 [context-packing-lost-in-the-middle.md](./context-packing-lost-in-the-middle.md)；hybrid + rerank 見 [hybrid-search-rerank.md](./hybrid-search-rerank.md)。**本篇講：點解「先抽文字再 embedding」會喺表、印章、掃描件失手；ColPali 類模型點用 patch 向量打 MaxSim；同文本庫點分流、點引用、點算存储同生成成本。**
+> 文本解析管道見 [document-ingestion-parsing.md](./document-ingestion-parsing.md)；ColBERT／MaxSim 見 [colbert-late-interaction.md](./colbert-late-interaction.md)；磁碟索引見 [diskann-disk-ann.md](./diskann-disk-ann.md)；組裝見 [context-packing-lost-in-the-middle.md](./context-packing-lost-in-the-middle.md)；hybrid + rerank 見 [hybrid-search-rerank.md](./hybrid-search-rerank.md)；何時仍要用版面解析／OCR／表還原見 [layout-aware-vs-colpali.md](./layout-aware-vs-colpali.md)；視覺文檔安全見 [../07-system-design/visual-prompt-injection-doc-security.md](../07-system-design/visual-prompt-injection-doc-security.md)。**本篇講：點解「先抽文字再 embedding」會喺表、印章、掃描件失手；ColPali 類模型點用 patch 向量打 MaxSim；同文本庫點分流、點引用、點算存储同生成成本。**
 
 ## 人話
 
