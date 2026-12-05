@@ -23,6 +23,7 @@
 - [RAG 新鮮度與 Index Lag](./rag-freshness-index-lag.md)
 - [向量索引取捨：HNSW vs IVF-PQ、量化、過濾檢索](./vector-index-tradeoffs.md)
 - [DiskANN／磁碟 ANN（RAM 放 PQ、SSD 放圖同原向量）](./diskann-disk-ann.md)
+- [生成式檢索／Semantic IDs（約束解碼、碰撞、新鮮度，對照 ANN／HyDE）](./generative-retrieval-semantic-ids.md)
 - [Embedding 模型選型](./embedding-model-selection.md)
 - [Matryoshka／可變維度（截前綴、重正規化、分維召回）](./matryoshka-variable-dimensions.md)
 - [二元量化／RaBitQ（1-bit 碼、無偏估距、精排與版本）](./binary-quantization-rabitq.md)
