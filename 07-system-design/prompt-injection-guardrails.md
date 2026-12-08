@@ -23,6 +23,7 @@ A：API 層面有 role（system/user/assistant）有幫助，但**不夠**。Ind
 A：可以當一層，但審核模型同樣可被騙，且多一次延遲／成本。適合當信號，不適合作唯一閘門。關鍵高危路徑仍要用規則／權限／人審。
 
 **Q：RAG 知識庫被投毒怎麼辦？**  
+> 檢索投毒專篇見 [rag-corpus-poisoning.md](./rag-corpus-poisoning.md)。  
 A：這是 supply-chain 問題：寫入要鑑權與審核、chunk 帶來源與信任等級、檢索可按 trust tier 過濾、定期掃描「指令語氣」異常文件、出事能按 `docId` 下架並重 embed。
 
 **Q：Guardrail 會不會誤殺正常請求？**  

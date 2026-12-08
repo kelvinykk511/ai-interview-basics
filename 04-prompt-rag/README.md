@@ -20,6 +20,7 @@
 - [Multi-tenant RAG 隔離](./multi-tenant-rag.md)
 - [Hybrid Search + Rerank](./hybrid-search-rerank.md)
 - [Reranker 上線實戰](./reranker-production.md)
+- [LLM listwise rerank（RankGPT 類）vs cross-encoder（排列≠分數、sliding window、位置偏差、級聯）](./llm-listwise-rerank.md)
 - [RAG 新鮮度與 Index Lag](./rag-freshness-index-lag.md)
 - [向量索引取捨：HNSW vs IVF-PQ、量化、過濾檢索](./vector-index-tradeoffs.md)
 - [DiskANN／磁碟 ANN（RAM 放 PQ、SSD 放圖同原向量）](./diskann-disk-ann.md)

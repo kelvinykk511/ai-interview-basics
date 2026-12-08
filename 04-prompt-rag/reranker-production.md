@@ -19,7 +19,7 @@
 3. **可唔可以用分數做「無相關就拒答」？** raw logit/sigmoid 未校準。喺自己標註集做 Platt / isotonic 校準，再按 risk–coverage 揀閾值。
 4. **Reranker timeout？** 設硬 timeout（如 150ms）→ 用 RRF 原排序 + 打 metric + circuit breaker。
 5. **長 chunk 被截斷？** cross-encoder 多數 max 512 tokens，答案喺尾會睇唔到 → rerank 用 chunk 唔用全文，或切段取最高分（max-passage）。
-6. **LLM listwise rerank vs cross-encoder？** LLM 準但貴、慢、有位置偏差、輸出要 parse；常見做法係 cross-encoder 做主，LLM 只用喺高價值查詢。
+6. **LLM listwise rerank vs cross-encoder？** LLM 準但貴、慢、有位置偏差、輸出要 parse；常見做法係 cross-encoder 做主，LLM 只用喺高價值查詢。深挖見 [llm-listwise-rerank.md](./llm-listwise-rerank.md)。
 7. **多租戶/ACL？** rerank 前先過權限，唔好 rerank 完先 filter（浪費名額 + log 泄漏風險）。
 
 ## 小練習

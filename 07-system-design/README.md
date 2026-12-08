@@ -11,6 +11,7 @@
 - [Tool-use 延遲與並行工具](./tool-use-latency-parallel.md)
 - [Prompt Injection 與 Guardrails](./prompt-injection-guardrails.md)
 - [圖像 Prompt Injection／視覺文檔安全（雙通道對賬、圖唔進 system、trust tier）](./visual-prompt-injection-doc-security.md)
+- [RAG 語料投毒／檢索投毒（檢索條件＋生成條件、信任層、權威源、探針回滾）](./rag-corpus-poisoning.md)
 - [Structured Output／JSON Mode](./structured-output-json.md)
 - [LLM 可觀測性：Token、TTFT、成本與 Trace](./llm-observability.md)
 - [線上 LLM 評估：Shadow、Canary 與護欄指標](./online-llm-eval-canary.md)
