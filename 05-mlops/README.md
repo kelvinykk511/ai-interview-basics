@@ -18,6 +18,7 @@
 - [Speculative Decoding × Continuous Batching：高負載時加速為何消失](./speculative-x-continuous-batching.md)
 - [Prefill／Decode 分離（P/D Disaggregation）](./prefill-decode-disaggregation.md)
 - [MoE Serving／Expert Parallel（總參數 vs 激活參數、EP vs TP、all-to-all、負載不均）](./moe-expert-parallel-serving.md)
+- [KV Cache Offload／分層 KV Store（GPU → CPU → SSD、慳重複 prefill、精確前綴、隔離）](./kv-cache-offload-tiered-kv.md)
 - [Semantic Cache：LLM 回應快取（命中、誤命中與失效）](./semantic-cache.md)
 - [LLM 成本路由／模型級聯](./llm-cost-routing-cascade.md)
 - [Token 限流與多租戶配額（TPM / RPM / 預扣再結算）](./token-rate-limit-quota.md)

@@ -13,6 +13,7 @@
 - [圖像 Prompt Injection／視覺文檔安全（雙通道對賬、圖唔進 system、trust tier）](./visual-prompt-injection-doc-security.md)
 - [RAG 語料投毒／檢索投毒（檢索條件＋生成條件、信任層、權威源、探針回滾）](./rag-corpus-poisoning.md)
 - [向量庫隱私／Embedding Inversion（向量唔係加密、反演／成員推斷、量化≠加密、第三方邊界、刪除全鏈路）](./embedding-inversion-vector-privacy.md)
+- [RAG 權限感知檢索／Document-level ACL（身份來源、pre/post-filter、衍生資料、撤權、存在性洩漏）](./rag-permission-aware-retrieval-acl.md)
 - [Structured Output／JSON Mode](./structured-output-json.md)
 - [LLM 可觀測性：Token、TTFT、成本與 Trace](./llm-observability.md)
 - [線上 LLM 評估：Shadow、Canary 與護欄指標](./online-llm-eval-canary.md)
