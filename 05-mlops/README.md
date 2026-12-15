@@ -19,6 +19,8 @@
 - [Prefill／Decode 分離（P/D Disaggregation）](./prefill-decode-disaggregation.md)
 - [MoE Serving／Expert Parallel（總參數 vs 激活參數、EP vs TP、all-to-all、負載不均）](./moe-expert-parallel-serving.md)
 - [KV Cache Offload／分層 KV Store（GPU → CPU → SSD、慳重複 prefill、精確前綴、隔離）](./kv-cache-offload-tiered-kv.md)
+- [多模態 LLM Serving（視覺 token、prefill 成本、圖文混批、編碼器 cache）](./multimodal-llm-serving.md)
+- [結構化解碼／Constrained Decoding 深挖（文法遮罩、tokenizer 對齊、編譯 cache、失敗模式）](./constrained-decoding-serving.md)
 - [Semantic Cache：LLM 回應快取（命中、誤命中與失效）](./semantic-cache.md)
 - [LLM 成本路由／模型級聯](./llm-cost-routing-cascade.md)
 - [Token 限流與多租戶配額（TPM / RPM / 預扣再結算）](./token-rate-limit-quota.md)
