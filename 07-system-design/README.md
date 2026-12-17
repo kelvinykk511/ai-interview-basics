@@ -29,3 +29,4 @@
 - [Guardrail／Moderation 延遲預算（Cascade、Speculative、分 tier fail）](./guardrail-moderation-latency.md)
 - [AI 網關多模型 Fallback 語義一致性（Capability Matrix、拒答漂移）](./llm-gateway-fallback-semantics.md)
 - [LLM A/B 實驗統計（單位、功效、Peeking、護欄）](./llm-ab-experiment-stats.md)
+- [多模態輸出評估（讀圖幻覺、OCR 對賬、前提唔成立、切片）](./multimodal-output-eval.md)
