@@ -28,3 +28,4 @@
 - [離線批量推理（Batch API、冪等 custom_id、部分失敗）](./batch-inference-offline-jobs.md)
 - [Fine-tune vs RAG 取捨](./finetune-vs-rag.md)
 - [Fine-tune 數據管線（來源、洩漏、產明日誌同版本）](./finetune-data-pipeline.md)
+- [Reasoning Models／Test-time Compute 工程設計與 Serving（TTVT、thinking budget、跨輪剝離、路由）](./reasoning-models-test-time-compute.md)
