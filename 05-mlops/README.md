@@ -29,3 +29,7 @@
 - [Fine-tune vs RAG 取捨](./finetune-vs-rag.md)
 - [Fine-tune 數據管線（來源、洩漏、產明日誌同版本）](./finetune-data-pipeline.md)
 - [Reasoning Models／Test-time Compute 工程設計與 Serving（TTVT、thinking budget、跨輪剝離、路由）](./reasoning-models-test-time-compute.md)
+- [Post-training 對齊與強化學習（SFT vs DPO vs RLVR／GRPO 工程視角）](./post-training-sft-dpo-rlvr.md)
+- [RoPE 與長上下文擴展（工程視角：位置編碼、YaRN 與 Effective Context）](./rope-long-context-extension.md)
+- [Attention KV 記憶體壓縮架構（MHA vs MQA vs GQA vs DeepSeek MLA 工程視角）](./attention-kv-compression-gqa-mla.md)
+- [Model Distillation（模型蒸餾工程：教師數據合成、Logit vs 軌跡蒸餾與上線陷阱）](./model-distillation-production.md)
